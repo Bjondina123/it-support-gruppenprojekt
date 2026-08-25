@@ -9,3 +9,11 @@ echo ""
 echo "Arbeitsspeicher:"
 free -h
 
+echo ""
+echo "Home-Verzeichnis Groesse:"
+du -sh ~
+
+echo ""
+echo "Freier Speicher (Zusammenfassung):"
+df -h / | tail -1
+
