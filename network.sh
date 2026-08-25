@@ -1,5 +1,5 @@
 #!/bin/bash
-
+# Erweiterte Version mit DNS und WSL-Netzwerkdetails
 echo "Netzwerkinformationen"
 echo "====================="
 echo "Hostname:"
@@ -20,4 +20,5 @@ grep "nameserver" /etc/resolv.conf | head -1
 echo ""
 echo "WSL-Netzwerkdetails:"
 ip addr show eth0 | grep inet
+
 
