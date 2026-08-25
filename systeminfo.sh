@@ -1,5 +1,5 @@
 #!/bin/bash
-
+# Erweiterte Version mit Datum, Benutzer und OS
 echo "Systeminformationen"
 echo "==================="
 echo "Hostname:"
