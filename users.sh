@@ -1,5 +1,5 @@
 #!/bin/bash
-
+# Erweiterte Version mit Home-Verzeichnis, Shell und Benutzern
 echo "Benutzerinformationen"
 echo "====================="
 echo "Aktueller Benutzer:"
@@ -20,4 +20,5 @@ echo $SHELL
 echo ""
 echo "Angemeldete Benutzer:"
 who
+
 
