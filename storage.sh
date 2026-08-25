@@ -1,5 +1,5 @@
 #!/bin/bash
-
+# Erweiterte Version mit Home-Verzeichnis und freiem Speicher
 echo "Speicherinformationen"
 echo "====================="
 echo "Festplattenbelegung:"
